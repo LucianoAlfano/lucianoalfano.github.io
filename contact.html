@@ -3,15 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>!function(h){h.classList.add('js');var s=null;try{s=window.sessionStorage}catch(e){}setTimeout(function(){if(!window.__arcadeOK||!window.__siteJS){h.classList.add('nofx','ready');h.classList.remove('boot','boot-lock')}},4000)}(document.documentElement);</script>
   <meta name="description" content="Contact Luciano Alfano, automotive and electrical engineer.">
   <title>Contact | Luciano Alfano</title>
+  <link rel="canonical" href="https://lucianoalfano.github.io/contact.html">
+  <meta name="theme-color" content="#04030c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luciano Alfano">
+  <meta property="og:title" content="Contact | Luciano Alfano">
+  <meta property="og:description" content="Contact Luciano Alfano, automotive and electrical engineer.">
+  <meta property="og:url" content="https://lucianoalfano.github.io/contact.html">
+  <meta property="og:image" content="https://lucianoalfano.github.io/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Luciano Alfano, Automotive and Electrical Engineer portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
-  <script src="script.js?v=9" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="arcade.css?v=12">
+  <script src="script.js?v=12" defer></script>
+  <script src="arcade.js?v=12" defer></script>
 </head>
 <body id="top">
+<a class="skip-link" href="#main">SKIP TO CONTENT</a>
 <div class="scroll-progress" aria-hidden="true"></div>
 <header class="site-header">
   <nav class="navbar shell" aria-label="Main navigation">
@@ -21,14 +39,15 @@
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     <div class="nav-links" id="nav-links">
-      <a href="index.html">Projects</a>
+      <a href="index.html#projects-start">Projects</a>
+      <a href="index.html#profile">Profile</a>
       <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a class="active" href="contact.html">Contact</a>
-      <a class="nav-cta" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">Play Wildspark ↗</a>
+      <a class="active" href="contact.html" aria-current="page">Contact</a>
+      <a class="nav-cta" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">Play Wildspark <span class="sym" aria-hidden="true">↗</span></a>
     </div>
   </nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <section class="contact-page shell">
     <div class="contact-intro reveal">
       <p class="kicker">&#9654; CONTINUE?</p>
@@ -36,16 +55,27 @@
       <p>Reach out about automotive systems, electronics, embedded controls, PCB design, tooling, fabrication, or multidisciplinary development.</p>
     </div>
     <div class="contact-actions reveal">
-      <a href="mailto:lucianoa8@yahoo.com"><small>EMAIL</small><strong>lucianoa8@yahoo.com</strong><b>→</b></a>
-      <a href="https://www.linkedin.com/in/lucianoalfano" target="_blank" rel="noopener noreferrer"><small>LINKEDIN</small><strong>linkedin.com/in/lucianoalfano</strong><b>↗</b></a>
-      <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener"><small>RESUME</small><strong>View resume PDF</strong><b>↗</b></a>
-      <a href="Luciano%20Alfano%20Resume.pdf" download="Luciano-Alfano-Resume.pdf"><small>DOWNLOAD</small><strong>Download resume</strong><b>↓</b></a>
-      <a href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer"><small>LIVE PROJECT</small><strong>Play Wildspark</strong><b>↗</b></a>
+      <a href="mailto:lucianoa8@yahoo.com"><small>EMAIL</small><strong>lucianoa8@yahoo.com</strong><b><span class="sym" aria-hidden="true">→</span></b></a>
+      <a href="https://www.linkedin.com/in/lucianoalfano" target="_blank" rel="noopener noreferrer"><small>LINKEDIN</small><strong>linkedin.com/in/lucianoalfano</strong><b><span class="sym" aria-hidden="true">↗</span></b></a>
+      <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener"><small>RESUME</small><strong>View resume PDF</strong><b><span class="sym" aria-hidden="true">↗</span></b></a>
+      <a href="Luciano%20Alfano%20Resume.pdf" download="Luciano-Alfano-Resume.pdf"><small>DOWNLOAD</small><strong>Download resume</strong><b><span class="sym" aria-hidden="true">↓</span></b></a>
+      <a href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer"><small>LIVE PROJECT</small><strong>Play Wildspark</strong><b><span class="sym" aria-hidden="true">↗</span></b></a>
     </div>
   </section>
 </main>
 <footer>
-  <div class="footer-inner shell"><strong>LUCIANO ALFANO</strong><span>AUTOMOTIVE &amp; ELECTRICAL ENGINEER</span><span>© <span id="year"></span></span></div>
+  <div class="footer-inner shell">
+    <div class="f-id"><strong>LUCIANO ALFANO</strong><span>AUTOMOTIVE &amp; ELECTRICAL ENGINEER</span></div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="mailto:lucianoa8@yahoo.com">EMAIL</a>
+      <a href="https://www.linkedin.com/in/lucianoalfano" target="_blank" rel="noopener noreferrer">LINKEDIN <span class="sym" aria-hidden="true">↗</span></a>
+      <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">RESUME <span class="sym" aria-hidden="true">↗</span></a>
+      <a href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">WILDSPARK <span class="sym" aria-hidden="true">↗</span></a>
+    </nav>
+    <span>© <span id="year">2026</span></span>
+    <button class="to-top" type="button" aria-label="Back to top"><span class="sym" aria-hidden="true">▲</span> TOP</button>
+    <p class="cheat" aria-hidden="true">CHEAT CODE: <span class="sym" aria-hidden="true">↑ ↑ ↓ ↓ ← → ← →</span> B A</p>
+  </div>
 </footer>
 </body>
 </html>

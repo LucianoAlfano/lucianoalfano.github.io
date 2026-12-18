@@ -3,15 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>!function(h){h.classList.add('js');var s=null;try{s=window.sessionStorage}catch(e){}try{if(s&&!s.getItem('la-boot')&&matchMedia('(prefers-reduced-motion: no-preference)').matches)h.classList.add('boot');s&&s.setItem('la-boot','1')}catch(e){}setTimeout(function(){if(!window.__arcadeOK||!window.__siteJS){h.classList.add('nofx','ready');h.classList.remove('boot','boot-lock')}},4000)}(document.documentElement);</script>
   <meta name="description" content="Luciano Alfano engineering portfolio: embedded systems, PCB design, tooling, CAD, fabrication, and game development.">
   <title>Luciano Alfano | Automotive &amp; Electrical Engineering Portfolio</title>
+  <link rel="canonical" href="https://lucianoalfano.github.io/">
+  <meta name="theme-color" content="#04030c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luciano Alfano">
+  <meta property="og:title" content="Luciano Alfano | Automotive &amp; Electrical Engineering Portfolio">
+  <meta property="og:description" content="Luciano Alfano engineering portfolio: embedded systems, PCB design, tooling, CAD, fabrication, and game development.">
+  <meta property="og:url" content="https://lucianoalfano.github.io/">
+  <meta property="og:image" content="https://lucianoalfano.github.io/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Luciano Alfano, Automotive and Electrical Engineer portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Luciano Alfano","jobTitle":"Remanufacturing Process Engineer","worksFor":{"@type":"Organization","name":"CRP Industries"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Coastal Carolina University"},"url":"https://lucianoalfano.github.io/","sameAs":["https://www.linkedin.com/in/lucianoalfano","https://github.com/LucianoAlfano"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
-  <script src="script.js?v=9" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="arcade.css?v=12">
+  <script src="script.js?v=12" defer></script>
+  <script src="arcade.js?v=12" defer></script>
 </head>
 <body id="top">
+<a class="skip-link" href="#main">SKIP TO CONTENT</a>
 <div class="scroll-progress" aria-hidden="true"></div>
 <header class="site-header">
   <nav class="navbar shell" aria-label="Main navigation">
@@ -21,29 +40,72 @@
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     <div class="nav-links" id="nav-links">
-      <a class="active" href="index.html">Projects</a>
+      <a class="active" href="#projects-start" aria-current="page">Projects</a>
+      <a href="#profile">Profile</a>
       <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">Resume</a>
       <a href="contact.html">Contact</a>
-      <a class="nav-cta" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">Play Wildspark ↗</a>
+      <a class="nav-cta" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">Play Wildspark <span class="sym" aria-hidden="true">↗</span></a>
     </div>
   </nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <section class="page-hero shell reveal">
     <p class="kicker">&#9654; PLAYER 1 &middot; AUTOMOTIVE &amp; ELECTRICAL ENGINEER</p>
     <h1 class="arcade-title">LUCIANO<br>ALFANO</h1>
     <p class="hero-sub">Engineering ideas into <span class="gradient-text">working systems.</span></p>
     <p class="hero-summary">Automotive systems, embedded electronics, PCB design, CAD, fabrication, and interactive software.</p>
     <div class="hero-actions">
-      <a class="button primary" href="#projects-start">EXPLORE PROJECTS ↓</a>
-      <a class="button ghost" href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">VIEW RESUME ↗</a>
+      <a class="button primary" href="#projects-start">EXPLORE PROJECTS <span class="sym" aria-hidden="true">↓</span></a>
+      <a class="button ghost" href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">VIEW RESUME <span class="sym" aria-hidden="true">↗</span></a>
     </div>
-    <a class="press-start" href="#projects-start">PRESS START</a>
+    <a class="press-start" href="#projects-start" aria-label="Press start: jump to projects">PRESS START</a>
+  </section>
+
+  <section class="profile shell" id="profile" aria-labelledby="profile-title">
+    <div class="profile-card reveal">
+      <div>
+        <p class="kicker">&#9654; PLAYER PROFILE</p>
+        <h2 id="profile-title">From the garage to the engineering floor.</h2>
+        <p class="intro">Currently a <strong>Remanufacturing Process Engineer at CRP Industries</strong>, building test circuits, fixtures, and processes for automotive parts. B.S. in Engineering (Electrical concentration) with a minor in Applied Mathematics from Coastal Carolina University, Magna Cum Laude.</p>
+      </div>
+      <div class="hud">
+        <div><b data-count="5">05</b><span>FEATURED BUILDS</span></div>
+        <div><b data-count="4">04</b><span>YEARS AS A MOBILE MECHANIC</span></div>
+        <div><b><span class="sym" aria-hidden="true">★</span></b><span>MAGNA CUM LAUDE · CCU</span></div>
+      </div>
+    </div>
+    <div class="profile-grid">
+      <div class="panel reveal">
+        <h3>QUEST LOG</h3>
+        <ol class="quests">
+          <li class="now"><span class="q-when">JUN 2026 – NOW <span class="now-badge">ACTIVE</span></span><strong>Remanufacturing Process Engineer</strong><span class="q-where">CRP Industries · Conway, SC</span>
+            <ul>
+              <li>Builds circuits that mimic vehicle CAN systems to test electric auto parts</li>
+              <li>Develops remanufacturing processes for automotive steering systems</li>
+              <li>Designs inspection fixtures, gauges, and test equipment</li>
+              <li>Leads root-cause investigations and overseas manufacturing</li>
+            </ul>
+          </li>
+          <li><span class="q-when">MAR – SEP 2025</span><strong>Automotive Engineering Intern</strong><span class="q-where">CRP Industries · Conway, SC</span></li>
+          <li><span class="q-when">2021 – 2025</span><strong>Mobile Mechanic</strong><span class="q-where">Lucky&#8217;s Garage · Myrtle Beach, SC</span></li>
+          <li><span class="q-when">EDUCATION</span><strong>B.S. Engineering, Electrical Concentration</strong><span class="q-where">Coastal Carolina University · Minor in Applied Mathematics</span></li>
+        </ol>
+      </div>
+      <div class="panel reveal">
+        <h3>INVENTORY</h3>
+        <ul class="chips" aria-label="Skills">
+          <li>Fusion / SolidWorks CAD</li><li>3D printing &amp; prototyping</li><li>PCB design</li><li>Python</li><li>C++</li>
+          <li>Microcontroller &amp; Raspberry Pi circuits</li><li>CAN systems</li><li>Dewesoft DAQ</li><li>PFMEA &amp; control plans</li>
+          <li>Root-cause analysis</li><li>Reverse engineering</li><li>Web app development</li>
+        </ul>
+        <a class="button ghost" href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">FULL RESUME <span class="sym" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </section>
 
   <section class="project-intro shell reveal" id="projects-start">
     <div><p class="kicker">SELECT A LEVEL</p><h2>Five builds. One iterative engineering process.</h2></div>
-    <p>From architecture and prototypes to functional validation. Jump to a project or scroll through every case study. Click any image to view it full size.</p>
+    <p>From architecture and prototypes to functional validation. Jump to a project or scroll through every case study. Tap any image to zoom in, then use the arrows or swipe to flip through that build.</p>
   </section>
 
   <nav class="project-index shell" aria-label="Project index">
@@ -57,40 +119,40 @@
   <section class="project shell" id="cubesat">
     <div class="project-title reveal"><div><p class="tag">01 / EMBEDDED SYSTEMS + POWER ELECTRONICS</p><h2>ChantSat-1 3U CubeSat Demonstrator</h2></div></div>
     <div class="project-grid reveal">
-        <figure class="photo hero-photo"><img src="cubesat-team-presentation.jpg" alt="Final project presentation with the completed CubeSat demonstrator hardware" loading="lazy"><figcaption>Final project presentation with the completed ChantSat-1 demonstrator hardware.</figcaption></figure>
+        <figure class="photo hero-photo"><img src="img/cubesat-team-presentation-800.webp" srcset="img/cubesat-team-presentation-800.webp 800w, img/cubesat-team-presentation-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="2048" height="1536" alt="Final project presentation with the completed CubeSat demonstrator hardware" loading="lazy" decoding="async" data-full="cubesat-team-presentation.jpg"><figcaption>Final project presentation with the completed ChantSat-1 demonstrator hardware.</figcaption></figure>
         <article class="story"><h3>OVERVIEW</h3><p>Led end-to-end development of the first physical model built for Coastal Carolina University&#8217;s 3U CubeSat program, progressing from basic Arduino experience through system architecture, breadboard validation, perfboard integration, testing, and public presentation.</p><h3>INTEGRATED FUNCTIONS</h3><ul><li>Switchable solar and wall-power operation</li><li>Rechargeable battery with MPPT charge controller</li><li>Voltage and current telemetry displays</li><li>MicroSD data logging</li><li>ESP32 Bluetooth image reception</li><li>TFT display simulating a satellite &#8220;selfie stick&#8221; payload</li></ul></article>
-        <figure class="photo"><img src="cubesat-system-diagram.jpg" alt="CubeSat system wiring diagram" loading="lazy"><figcaption>Original system architecture defining power, telemetry, imaging, display, and data-logging interfaces.</figcaption></figure>
-        <figure class="photo"><img src="cubesat-breadboard.jpg" alt="Breadboard prototype of the CubeSat system" loading="lazy"><figcaption>Breadboard prototype used to validate the architecture before permanent integration.</figcaption></figure>
-        <figure class="photo"><img src="cubesat-solar-test.jpg" alt="CubeSat demonstrator connected to a solar panel during testing" loading="lazy"><figcaption>Solar-power and power-management validation.</figcaption></figure>
-        <figure class="photo wide"><img src="cubesat-perfboard-front.jpg" alt="Integrated CubeSat demonstrator on perfboard" loading="lazy"><figcaption>Final integrated perfboard platform with source switching, battery cutoff, telemetry, and imaging subsystems.</figcaption></figure>
-        <figure class="photo"><img src="cubesat-perfboard-rear.jpg" alt="Rear wiring of the CubeSat perfboard" loading="lazy"><figcaption>Hand-wired underside showing subsystem routing.</figcaption></figure>
-        <figure class="photo wide"><img src="cubesat-professional-presentation.jpg" alt="Presenting the ChantSat-1 payload architecture to a professional audience" loading="lazy"><figcaption>Presented the payload architecture and system operation to a professional audience.</figcaption></figure>
-        <figure class="photo"><img src="cubesat-capstone-presentation.jpg" alt="Capstone display with the powered demonstrator, solar panel, and poster" loading="lazy"><figcaption>Public capstone display with the powered demonstrator, test equipment, and technical poster.</figcaption></figure>
+        <figure class="photo"><img src="img/cubesat-system-diagram-800.webp" srcset="img/cubesat-system-diagram-800.webp 800w, img/cubesat-system-diagram-1284.webp 1284w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="1284" height="774" alt="CubeSat system wiring diagram" loading="lazy" decoding="async" data-full="cubesat-system-diagram.jpg"><figcaption>Original system architecture defining power, telemetry, imaging, display, and data-logging interfaces.</figcaption></figure>
+        <figure class="photo"><img src="img/cubesat-breadboard-800.webp" srcset="img/cubesat-breadboard-800.webp 800w, img/cubesat-breadboard-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="2048" height="1549" alt="Breadboard prototype of the CubeSat system" loading="lazy" decoding="async" data-full="cubesat-breadboard.jpg"><figcaption>Breadboard prototype used to validate the architecture before permanent integration.</figcaption></figure>
+        <figure class="photo"><img src="img/cubesat-solar-test-800.webp" srcset="img/cubesat-solar-test-800.webp 800w, img/cubesat-solar-test-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="2048" height="1152" alt="CubeSat demonstrator connected to a solar panel during testing" loading="lazy" decoding="async" data-full="cubesat-solar-test.jpg"><figcaption>Solar-power and power-management validation.</figcaption></figure>
+        <figure class="photo wide"><img src="img/cubesat-perfboard-front-800.webp" srcset="img/cubesat-perfboard-front-800.webp 800w, img/cubesat-perfboard-front-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="2048" height="1488" alt="Integrated CubeSat demonstrator on perfboard" loading="lazy" decoding="async" data-full="cubesat-perfboard-front.jpg"><figcaption>Final integrated perfboard platform with source switching, battery cutoff, telemetry, and imaging subsystems.</figcaption></figure>
+        <figure class="photo"><img src="img/cubesat-perfboard-rear-800.webp" srcset="img/cubesat-perfboard-rear-800.webp 800w, img/cubesat-perfboard-rear-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="2048" height="1491" alt="Rear wiring of the CubeSat perfboard" loading="lazy" decoding="async" data-full="cubesat-perfboard-rear.jpg"><figcaption>Hand-wired underside showing subsystem routing.</figcaption></figure>
+        <figure class="photo wide"><img src="img/cubesat-professional-presentation-800.webp" srcset="img/cubesat-professional-presentation-800.webp 800w, img/cubesat-professional-presentation-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="4096" height="2414" alt="Presenting the ChantSat-1 payload architecture to a professional audience" loading="lazy" decoding="async" data-full="cubesat-professional-presentation.jpg"><figcaption>Presented the payload architecture and system operation to a professional audience.</figcaption></figure>
+        <figure class="photo"><img src="img/cubesat-capstone-presentation-720.webp" srcset="img/cubesat-capstone-presentation-720.webp 720w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="720" height="960" alt="Capstone display with the powered demonstrator, solar panel, and poster" loading="lazy" decoding="async" data-full="cubesat-capstone-presentation.jpg"><figcaption>Public capstone display with the powered demonstrator, test equipment, and technical poster.</figcaption></figure>
     </div>
   </section>
 
   <section class="project shell" id="laser-fixture">
     <div class="project-title reveal"><div><p class="tag">02 / MECHANICAL DESIGN + TOOLING</p><h2>Laser Engraver Fixture</h2></div></div>
     <div class="project-grid reveal">
-        <figure class="photo hero-photo"><img src="laser-fixture-improved-shield.jpg" alt="Improved laser fixture with a black shield around the laser head" loading="lazy"><figcaption>Improved revision with refined printed parts and a protective laser-head shield.</figcaption></figure>
+        <figure class="photo hero-photo"><img src="img/laser-fixture-improved-shield-800.webp" srcset="img/laser-fixture-improved-shield-800.webp 800w, img/laser-fixture-improved-shield-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="2048" height="2025" alt="Improved laser fixture with a black shield around the laser head" loading="lazy" decoding="async" data-full="laser-fixture-improved-shield.jpg"><figcaption>Improved revision with refined printed parts and a protective laser-head shield.</figcaption></figure>
         <article class="story"><h3>OVERVIEW</h3><p>Designed and built an adjustable laser engraver fixture from 3D-printed components, metal guide rods, bearings, and threaded adjustment hardware. The design moved from a whiteboard sketch to CAD, a first build, and an improved revision.</p><h3>ITERATION HIGHLIGHTS</h3><ul><li>Vertical adjustment through a lead screw and handwheel</li><li>Parallel guide rods with bearing-supported motion</li><li>Horizontal extension for laser-head positioning</li><li>Revised printed geometry after prototype evaluation</li><li>Added laser-head shield to protect onlookers</li></ul></article>
-        <figure class="photo"><img src="laser-fixture-concept-sketch.jpg" alt="Whiteboard concept sketch of the fixture" loading="lazy"><figcaption>Initial concept sketch of the crank, lead screw, guides, and mounting.</figcaption></figure>
-        <figure class="photo"><img src="laser-fixture-cad-assembly.png" alt="CAD assembly of the fixture" loading="lazy"><figcaption>CAD assembly combining printed parts with rods, bearings, and a lead screw.</figcaption></figure>
-        <figure class="photo"><img src="laser-fixture-prototype.jpg" alt="First constructed version of the fixture" loading="lazy"><figcaption>First functional build used to validate rigidity and adjustment range.</figcaption></figure>
+        <figure class="photo"><img src="img/laser-fixture-concept-sketch-800.webp" srcset="img/laser-fixture-concept-sketch-800.webp 800w, img/laser-fixture-concept-sketch-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="2048" height="1269" alt="Whiteboard concept sketch of the fixture" loading="lazy" decoding="async" data-full="laser-fixture-concept-sketch.jpg"><figcaption>Initial concept sketch of the crank, lead screw, guides, and mounting.</figcaption></figure>
+        <figure class="photo"><img src="img/laser-fixture-cad-assembly-800.webp" srcset="img/laser-fixture-cad-assembly-800.webp 800w, img/laser-fixture-cad-assembly-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="1920" height="1080" alt="CAD assembly of the fixture" loading="lazy" decoding="async" data-full="laser-fixture-cad-assembly.png"><figcaption>CAD assembly combining printed parts with rods, bearings, and a lead screw.</figcaption></figure>
+        <figure class="photo"><img src="img/laser-fixture-prototype-800.webp" srcset="img/laser-fixture-prototype-800.webp 800w, img/laser-fixture-prototype-1152.webp 1152w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="1152" height="2048" alt="First constructed version of the fixture" loading="lazy" decoding="async" data-full="laser-fixture-prototype.jpg"><figcaption>First functional build used to validate rigidity and adjustment range.</figcaption></figure>
     </div>
   </section>
 
   <section class="project shell" id="wildspark">
-    <div class="project-title reveal"><div><p class="tag">03 / WEB GAME + MOBILE APP</p><h2>Wildspark</h2></div><a class="button primary" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">PLAY LIVE ↗</a></div>
+    <div class="project-title reveal"><div><p class="tag">03 / WEB GAME + MOBILE APP</p><h2>Wildspark</h2></div><a class="button primary" href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">PLAY LIVE <span class="sym" aria-hidden="true">↗</span></a></div>
     <div class="project-grid reveal">
-        <figure class="photo hero-photo"><img src="wildspark-hero.png" alt="Wildspark characters in a bright low-poly world" loading="lazy"><figcaption>Character encounter in Wildspark&#8217;s low-poly world.</figcaption></figure>
+        <figure class="photo hero-photo"><img src="img/wildspark-hero-800.webp" srcset="img/wildspark-hero-800.webp 800w, img/wildspark-hero-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="1920" height="868" alt="Wildspark characters in a bright low-poly world" loading="lazy" decoding="async" data-full="wildspark-hero.png"><figcaption>Character encounter in Wildspark&#8217;s low-poly world.</figcaption></figure>
         <article class="story"><h3>OVERVIEW</h3><p>A stylized 3D browser game and mobile experience built around exploration, character encounters, and platforming. It evolved from a 2D handheld-style concept through a block-style 3D beta to its current low-poly look.</p><h3>HIGHLIGHTS</h3><ul><li>Custom low-poly environments and characters</li><li>Third-person exploration and platforming</li><li>Touchscreen controls, menus, and inventory</li><li>Live browser deployment through Netlify</li></ul></article>
-        <figure class="photo"><img src="wildspark-exploration.png" alt="Wildspark player exploring a grassy landscape" loading="lazy"><figcaption>Open-area exploration.</figcaption></figure>
-        <figure class="photo wide"><img src="wildspark-lava-level.png" alt="Wildspark platforming level above lava" loading="lazy"><figcaption>Platforming sequence above a lava hazard.</figcaption></figure>
+        <figure class="photo"><img src="img/wildspark-exploration-800.webp" srcset="img/wildspark-exploration-800.webp 800w, img/wildspark-exploration-1600.webp 1600w" sizes="(max-width: 650px) 94vw, (max-width: 900px) 47vw, 390px" width="1920" height="868" alt="Wildspark player exploring a grassy landscape" loading="lazy" decoding="async" data-full="wildspark-exploration.png"><figcaption>Open-area exploration.</figcaption></figure>
+        <figure class="photo wide"><img src="img/wildspark-lava-level-800.webp" srcset="img/wildspark-lava-level-800.webp 800w, img/wildspark-lava-level-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="1920" height="868" alt="Wildspark platforming level above lava" loading="lazy" decoding="async" data-full="wildspark-lava-level.png"><figcaption>Platforming sequence above a lava hazard.</figcaption></figure>
         <div class="phone-row">
-        <figure class="photo"><img src="wildspark-beta-2d.jpg" alt="Early 2D Wildspark prototype" loading="lazy"><figcaption>Beta 1: 2D concept inspired by classic handheld games.</figcaption></figure>
-        <figure class="photo"><img src="wildspark-beta-3d.jpg" alt="Early block-style 3D Wildspark prototype" loading="lazy"><figcaption>Beta 2: block-style 3D prototype.</figcaption></figure>
-        <figure class="photo"><img src="wildspark-mobile-ui.jpg" alt="Current Wildspark mobile interface" loading="lazy"><figcaption>Current mobile interface with touch controls and menus.</figcaption></figure>
+        <figure class="photo"><img src="img/wildspark-beta-2d-800.webp" srcset="img/wildspark-beta-2d-800.webp 800w" sizes="(max-width: 650px) 31vw, 390px" width="947" height="2048" alt="Early 2D Wildspark prototype" loading="lazy" decoding="async" data-full="wildspark-beta-2d.jpg"><figcaption>Beta 1: 2D concept inspired by classic handheld games.</figcaption></figure>
+        <figure class="photo"><img src="img/wildspark-beta-3d-800.webp" srcset="img/wildspark-beta-3d-800.webp 800w" sizes="(max-width: 650px) 31vw, 390px" width="947" height="2048" alt="Early block-style 3D Wildspark prototype" loading="lazy" decoding="async" data-full="wildspark-beta-3d.jpg"><figcaption>Beta 2: block-style 3D prototype.</figcaption></figure>
+        <figure class="photo"><img src="img/wildspark-mobile-ui-800.webp" srcset="img/wildspark-mobile-ui-800.webp 800w" sizes="(max-width: 650px) 31vw, 390px" width="947" height="2048" alt="Current Wildspark mobile interface" loading="lazy" decoding="async" data-full="wildspark-mobile-ui.jpg"><figcaption>Current mobile interface with touch controls and menus.</figcaption></figure>
         </div>
     </div>
   </section>
@@ -98,11 +160,11 @@
   <section class="project shell" id="compact-usb">
     <div class="project-title reveal"><div><p class="tag">04 / COMPACT ELECTRONICS</p><h2>Compact USB On/Off Control PCB</h2></div></div>
     <div class="project-grid reveal">
-        <figure class="photo hero-photo"><img src="compact-usb-control-pcb.png" alt="Compact USB control PCB 3D model" loading="lazy"><figcaption>PCB design render.</figcaption></figure>
+        <figure class="photo hero-photo"><img src="img/compact-usb-control-pcb-800.webp" srcset="img/compact-usb-control-pcb-800.webp 800w, img/compact-usb-control-pcb-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="1920" height="1080" alt="Compact USB control PCB 3D model" loading="lazy" decoding="async" data-full="compact-usb-control-pcb.png"><figcaption>PCB design render.</figcaption></figure>
         <article class="story"><h3>OVERVIEW</h3><p>Designed, ordered, assembled, and validated a compact inline USB control PCB. The connected device stays powered off and only receives power while the momentary button is held.</p><h3>PROJECT FOCUS</h3><ul><li>Compact board outline and connector placement</li><li>USB input and output integration</li><li>Normally-off momentary pushbutton operation</li><li>PCB ordering, assembly, and soldering</li><li>Functional power testing with a live device</li></ul></article>
         <div class="duo-row">
-        <figure class="photo"><img src="usb-control-device-off.jpg" alt="Assembled PCB with the button released and the device off" loading="lazy"><figcaption>Button released: the connected device stays off.</figcaption></figure>
-        <figure class="photo"><img src="usb-control-device-on.jpg" alt="Assembled PCB with the button held and the red light on" loading="lazy"><figcaption>Button held: the device powers on and the red light turns on.</figcaption></figure>
+        <figure class="photo"><img src="img/usb-control-device-off-800.webp" srcset="img/usb-control-device-off-800.webp 800w, img/usb-control-device-off-1155.webp 1155w" sizes="(max-width: 650px) 94vw, 590px" width="1155" height="2048" alt="Assembled PCB with the button released and the device off" loading="lazy" decoding="async" data-full="usb-control-device-off.jpg"><figcaption>Button released: the connected device stays off.</figcaption></figure>
+        <figure class="photo"><img src="img/usb-control-device-on-800.webp" srcset="img/usb-control-device-on-800.webp 800w, img/usb-control-device-on-1155.webp 1155w" sizes="(max-width: 650px) 94vw, 590px" width="1155" height="2048" alt="Assembled PCB with the button held and the red light on" loading="lazy" decoding="async" data-full="usb-control-device-on.jpg"><figcaption>Button held: the device powers on and the red light turns on.</figcaption></figure>
         </div>
     </div>
   </section>
@@ -110,20 +172,47 @@
   <section class="project shell" id="game-controller">
     <div class="project-title reveal"><div><p class="tag">05 / PCB + 3D PRINTING</p><h2>Raspberry Pi Pico Game Controller</h2></div></div>
     <div class="project-grid reveal">
-        <figure class="photo hero-photo"><img src="controller-pcb-assembly.png" alt="Controller PCB inside a 3D-printable shell" loading="lazy"><figcaption>Controller PCB integrated into the printable enclosure.</figcaption></figure>
+        <figure class="photo hero-photo"><img src="img/controller-pcb-assembly-800.webp" srcset="img/controller-pcb-assembly-800.webp 800w, img/controller-pcb-assembly-1600.webp 1600w" sizes="(max-width: 900px) 94vw, 780px" width="1920" height="1080" alt="Controller PCB inside a 3D-printable shell" loading="lazy" decoding="async" data-full="controller-pcb-assembly.png"><figcaption>Controller PCB integrated into the printable enclosure.</figcaption></figure>
         <article class="story"><h3>OVERVIEW</h3><p>A simple video game controller built around a Raspberry Pi Pico with a custom 3D-printable shell.</p><h3>PROJECT FOCUS</h3><ul><li>Raspberry Pi Pico-based controls</li><li>Four directional pushbuttons</li><li>Custom-shaped PCB and mounting points</li><li>PCB-to-enclosure integration</li></ul></article>
-        <figure class="photo full"><img src="controller-pcb.png" alt="Controller PCB with Raspberry Pi Pico and four buttons" loading="lazy"><figcaption>Custom PCB layout with the Pico and directional inputs.</figcaption></figure>
+        <figure class="photo full"><img src="img/controller-pcb-800.webp" srcset="img/controller-pcb-800.webp 800w, img/controller-pcb-1600.webp 1600w" sizes="(max-width: 1220px) 94vw, 1180px" width="1920" height="1080" alt="Controller PCB with Raspberry Pi Pico and four buttons" loading="lazy" decoding="async" data-full="controller-pcb.png"><figcaption>Custom PCB layout with the Pico and directional inputs.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="finale shell" id="continue" aria-labelledby="finale-title">
+    <div class="finale-card reveal">
+      <p class="kicker"><span class="sym" aria-hidden="true">★</span> ALL 5 LEVELS CLEARED</p>
+      <h2 id="finale-title">READY FOR THE NEXT LEVEL?</h2>
+      <p>Have a role, project, or idea in automotive systems, electronics, or embedded controls? Let&#8217;s talk.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="mailto:lucianoa8@yahoo.com">EMAIL ME <span class="sym" aria-hidden="true">→</span></a>
+        <a class="button ghost" href="https://www.linkedin.com/in/lucianoalfano" target="_blank" rel="noopener noreferrer">LINKEDIN <span class="sym" aria-hidden="true">↗</span></a>
+        <a class="button ghost" href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">RESUME <span class="sym" aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </section>
 
 </main>
 <footer>
-  <div class="footer-inner shell"><strong>LUCIANO ALFANO</strong><span>AUTOMOTIVE &amp; ELECTRICAL ENGINEER</span><span>© <span id="year"></span></span></div>
+  <div class="footer-inner shell">
+    <div class="f-id"><strong>LUCIANO ALFANO</strong><span>AUTOMOTIVE &amp; ELECTRICAL ENGINEER</span></div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="mailto:lucianoa8@yahoo.com">EMAIL</a>
+      <a href="https://www.linkedin.com/in/lucianoalfano" target="_blank" rel="noopener noreferrer">LINKEDIN <span class="sym" aria-hidden="true">↗</span></a>
+      <a href="Luciano%20Alfano%20Resume.pdf" target="_blank" rel="noopener">RESUME <span class="sym" aria-hidden="true">↗</span></a>
+      <a href="https://wildspark.netlify.app/" target="_blank" rel="noopener noreferrer">WILDSPARK <span class="sym" aria-hidden="true">↗</span></a>
+    </nav>
+    <span>© <span id="year">2026</span></span>
+    <button class="to-top" type="button" aria-label="Back to top"><span class="sym" aria-hidden="true">▲</span> TOP</button>
+    <p class="cheat" aria-hidden="true">CHEAT CODE: <span class="sym" aria-hidden="true">↑ ↑ ↓ ↓ ← → ← →</span> B A</p>
+  </div>
 </footer>
 <div class="lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="Full-size project image" hidden>
+  <p class="lightbox-count" aria-live="polite"></p>
   <button class="lightbox-close" type="button" aria-label="Close full-size image">X</button>
-  <img class="lightbox-image" src="" alt="">
-  <p class="lightbox-caption"></p>
+  <button class="lightbox-nav prev" type="button" aria-label="Previous image"><span class="sym" aria-hidden="true">◀</span></button>
+  <img class="lightbox-image" alt="">
+  <button class="lightbox-nav next" type="button" aria-label="Next image"><span class="sym" aria-hidden="true">▶</span></button>
+  <p class="lightbox-caption" aria-live="polite"></p>
 </div>
 </body>
 </html>

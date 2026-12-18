@@ -1,5 +1,6 @@
 (() => {
 'use strict';
+window.__siteJS = true;
 const $ = s => document.querySelector(s);
 
 /* ---------- Navigation, reveal, scroll progress ---------- */
@@ -17,7 +18,7 @@ const reveals = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window) {
   const ob = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('visible'); ob.unobserve(e.target); }
-  }), { threshold: .06 });
+  }), { threshold: 0, rootMargin: '0px 0px -6% 0px' });
   reveals.forEach(el => ob.observe(el));
 } else reveals.forEach(el => el.classList.add('visible'));
 
@@ -27,24 +28,68 @@ if (progress) addEventListener('scroll', () => {
   progress.style.width = (m ? scrollY / m * 100 : 0) + '%';
 }, { passive: true });
 
-/* ---------- Click-to-enlarge images ---------- */
+/* ---------- Click-to-enlarge images (per-project gallery) ---------- */
 const lb = $('#image-lightbox');
 if (lb) {
-  const full = lb.querySelector('.lightbox-image'), cap = lb.querySelector('.lightbox-caption'), close = lb.querySelector('.lightbox-close');
-  document.querySelectorAll('.photo img').forEach(img => {
+  const full = lb.querySelector('.lightbox-image'), cap = lb.querySelector('.lightbox-caption'),
+        count = lb.querySelector('.lightbox-count'), close = lb.querySelector('.lightbox-close'),
+        prev = lb.querySelector('.lightbox-nav.prev'), next = lb.querySelector('.lightbox-nav.next');
+  const imgs = [...document.querySelectorAll('.photo img')];
+  let set = [], idx = 0, opener = null;
+  const show = () => {
+    const img = set[idx];
+    full.src = img.dataset.full || img.currentSrc || img.src; full.alt = img.alt;
+    cap.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent || img.alt;
+    const title = img.closest('.project')?.querySelector('h2')?.textContent || '';
+    if (count) count.textContent = set.length > 1 ? `${title.toUpperCase()} · ${idx + 1} / ${set.length}` : title.toUpperCase();
+    if (prev) prev.hidden = next.hidden = set.length < 2;
+  };
+  const go = step => {
+    idx = (idx + step + set.length) % set.length;
+    full.classList.add('swap');
+    setTimeout(() => { show(); full.classList.remove('swap'); }, 120);
+  };
+  imgs.forEach(img => {
     img.tabIndex = 0; img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', `${img.alt} (open full size)`);
     const open = () => {
-      full.src = img.src; full.alt = img.alt;
-      cap.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent || img.alt;
+      const scope = img.closest('.project');
+      set = scope ? imgs.filter(i => scope.contains(i)) : [img];
+      idx = set.indexOf(img); opener = img;
+      show();
       lb.hidden = false; document.body.classList.add('lightbox-open'); close.focus();
     };
     img.addEventListener('click', open);
     img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
   });
-  const shut = () => { lb.hidden = true; full.src = ''; document.body.classList.remove('lightbox-open'); };
+  const shut = () => {
+    lb.hidden = true; full.removeAttribute('src'); document.body.classList.remove('lightbox-open');
+    opener?.focus({ preventScroll: true });
+  };
   close.addEventListener('click', shut);
+  prev?.addEventListener('click', () => go(-1));
+  next?.addEventListener('click', () => go(1));
   lb.addEventListener('click', e => { if (e.target === lb) shut(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) shut(); });
+  let tx = null, ty = null;
+  lb.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+  lb.addEventListener('touchend', e => {
+    if (tx === null || set.length < 2) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1);
+    tx = ty = null;
+  }, { passive: true });
+  addEventListener('keydown', e => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') shut();
+    else if (e.key === 'ArrowRight' && set.length > 1) go(1);
+    else if (e.key === 'ArrowLeft' && set.length > 1) go(-1);
+    else if (e.key === 'Tab') {
+      const btns = [...lb.querySelectorAll('button')].filter(b => !b.hidden);
+      const at = btns.indexOf(document.activeElement);
+      e.preventDefault();
+      btns[(at + (e.shiftKey ? -1 : 1) + btns.length) % btns.length].focus();
+    }
+  });
 }
 
 /* ---------- Pause / resume button ---------- */
@@ -53,7 +98,11 @@ let stored = null; try { stored = localStorage.getItem('space-paused'); } catch 
 let paused = stored === null ? reduced : stored === '1';
 const tog = document.createElement('button');
 tog.type = 'button'; tog.className = 'motion-toggle';
-const label = () => { tog.textContent = paused ? '▶ RESUME SPACE' : '❚❚ PAUSE SPACE'; tog.setAttribute('aria-pressed', String(paused)); };
+const label = () => {
+  tog.innerHTML = `<span class="mt-ico" aria-hidden="true">${paused ? '▶' : '❚❚'}</span><span class="mt-txt">${paused ? 'RESUME SPACE' : 'PAUSE SPACE'}</span>`;
+  tog.setAttribute('aria-label', paused ? 'Resume space animation' : 'Pause space animation');
+  tog.setAttribute('aria-pressed', String(paused));
+};
 label(); document.body.appendChild(tog);
 const toast = msg => { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2700); };
 
@@ -331,6 +380,9 @@ addEventListener('keydown', e => {
     if (paused) { paused = false; label(); start(); }
   }
 });
+
+/* ---------- Press Start = warp jump (from arcade.js) ---------- */
+addEventListener('arcade:warp', () => { if (!paused) warp = 1; });
 
 /* ---------- Cursor spark trail ---------- */
 if (!reduced) {
